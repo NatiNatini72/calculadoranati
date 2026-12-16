@@ -1,0 +1,168 @@
+
+/* ESTILO GENERAL */
+
+body {
+    background: linear-gradient(135deg, #ffe4ef, #eee0ff);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #a33d70;
+    margin: 0;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h2 {
+    font-size: 23px;
+}
+
+/* CONTENEDOR DE LA CALCULADORA */
+
+.calculadora {
+    background-color: #fff9fc;
+    max-width: 350px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 3px solid #f5b5d2;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px #dca8c5;
+}
+
+/* PANTALLA */
+
+#pantalla {
+    width: 100%;
+    box-sizing: border-box;
+    height: 70px;
+    background-color: #fff0f6;
+    color: #963c68;
+    border: 2px solid #f5b5d2;
+    border-radius: 15px;
+    font-size: 32px;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* DISTRIBUCION DE LOS BOTONES */
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* ESTILO DE LOS BOTONES */
+
+button {
+    background-color: #fce0ec;
+    color: #963c68;
+    border: none;
+    border-radius: 15px;
+    padding: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* EVENTO VISUAL DEL MOUSE */
+
+button:hover {
+    background-color: #f3a5ca;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* BOTONES DE OPERACIONES */
+
+.operador {
+    background-color: #e9dcfa;
+    color: #8052a0;
+}
+
+.especial {
+    background-color: #f7c3d9;
+}
+
+/* BOTON IGUAL */
+
+#igual {
+    background-color: #e77bab;
+    color: white;
+}
+
+/* BOTON CERO */
+
+.cero {
+    grid-column: span 2;
+}
+
+/* MENSAJES */
+
+#mensaje {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#contador {
+    font-size: 14px;
+}
+
+/* HISTORIAL */
+
+.historial {
+    border-top: 2px dashed #f5b5d2;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+#lista {
+    text-align: left;
+    font-size: 14px;
+    padding-left: 25px;
+}
+
+#borrarHistorial {
+    font-size: 13px;
+    padding: 10px;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    font-size: 13px;
+    margin-top: 30px;
+}
+/* COLORES DINAMICOS DE LA PANTALLA */
+
+#pantalla {
+    transition: 0.4s;
+}
+
+#pantalla.correcto {
+    background-color: #d5f5e3;
+    color: #287d50;
+    border-color: #82d9a5;
+}
+
+#pantalla.error {
+    background-color: #ffc9d2;
+    color: #b22222;
+    border-color: #ed8296;
+}
+
+/* EVENTOS DEL MOUSE */
+
+button.encima {
+    background-color: #f3a5ca;
+}
+
+button.presionado {
+    transform: scale(0.85);
+}

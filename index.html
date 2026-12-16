@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kawaii Calc</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>🌸 Kawaii Calc 🌸</h1>
+
+    <p>Matemáticas con un poquito de magia ✨</p>
+
+    <div class="calculadora">
+
+        <h2>🎀 Mi calculadora 🎀</h2>
+
+        <input type="text" id="pantalla" value="0" readonly>
+
+        <div class="botones">
+
+            <button class="especial" id="limpiar">AC</button>
+            <button class="especial" id="borrar">⌫</button>
+            <button class="operador" value="%">%</button>
+            <button class="operador" value="/">÷</button>
+
+            <button class="numero" value="7">7</button>
+            <button class="numero" value="8">8</button>
+            <button class="numero" value="9">9</button>
+            <button class="operador" value="*">×</button>
+
+            <button class="numero" value="4">4</button>
+            <button class="numero" value="5">5</button>
+            <button class="numero" value="6">6</button>
+            <button class="operador" value="-">−</button>
+
+            <button class="numero" value="1">1</button>
+            <button class="numero" value="2">2</button>
+            <button class="numero" value="3">3</button>
+            <button class="operador" value="+">+</button>
+
+            <button class="numero cero" value="0">0</button>
+            <button class="numero" value=".">.</button>
+            <button id="igual">=</button>
+
+        </div>
+
+        <p id="mensaje">💗 ¡Vamos a calcular!</p>
+
+        <p id="contador">Operaciones realizadas: 0</p>
+
+        <div class="historial">
+
+            <h3>📖 Historial de operaciones</h3>
+
+            <ul id="lista"></ul>
+
+            <button id="borrarHistorial">
+                🗑 Borrar historial
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>💕 Creado por Natividad Gutiérrez Jaco</p>
+        <p>IESTP José Pardo - Desarrollo de Sistemas de la Información</p>
+    </footer>
+
+    <script src="sujava.js"></script>
+
+</body>
+</html>
