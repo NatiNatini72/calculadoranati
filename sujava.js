@@ -338,6 +338,6 @@ botones.forEach((boton) => {
 
 pantalla.addEventListener("dblclick", () => {
 
-    window.alert("🎀 ¡Bienvenido a Kawaii Calc! 💗");
+    window.alert("🎀 ¡Bienvenido a la calculadora Kawaii! 💗");
 
 });
